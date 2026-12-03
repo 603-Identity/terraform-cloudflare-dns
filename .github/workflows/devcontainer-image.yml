@@ -27,4 +27,4 @@ jobs:
   verify:
     permissions:
       contents: read
-    uses: 603-Identity/devcontainers/.github/workflows/verify-devcontainer-image.yml@6ac20cedcd87ec09c84160a280f8a2c288cd85be # v1.0
+    uses: 603-Identity/devcontainers/.github/workflows/verify-devcontainer-image.yml@14e65fc0df497f8395abb5f51301e6dc1053e7fa # v1.10
