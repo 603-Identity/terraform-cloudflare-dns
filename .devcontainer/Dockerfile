@@ -33,7 +33,7 @@
 #     --cert-identity https://github.com/603-Identity/devcontainers/.github/workflows/build.yml@refs/heads/main \
 #     --cert-oidc-issuer https://token.actions.githubusercontent.com \
 #     --source-ref refs/heads/main --deny-self-hosted-runners
-FROM ghcr.io/603-identity/devcontainer-tofu:4.267@sha256:ca21dd224273b15cb61d286778d38a2d2748b4a131a62f7a1fdb8f02008cd400
+FROM ghcr.io/603-identity/devcontainer-tofu:4.908@sha256:59649be44093ae5832e8255e68733a3ee5a963a8a4756ee8f357090635916c41
 
 # The mount points for the home, dependency and cache volumes in devcontainer.json are
 # pre-created app-owned in the shared images, so there is nothing to add here for them.
